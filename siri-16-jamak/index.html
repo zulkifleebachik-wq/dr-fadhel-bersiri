@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="ms" data-lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ḥamīr atau Ḥumur? Rahsia Jamak dalam al-Qur'an</title>
+<meta name="description" content="Peringatan Ulama Siri 16: kenapa Luqmān 31:19 menyebut «ṣawt al-ḥamīr» sedangkan al-Muddaththir 74:50 menyebut «ḥumur»? Prof. Dr Fadil Salih as-Samarra'i tentang jamak yang dikhususkan al-Qur'an; nota renungan dwibahasa AtTartil.">
+<meta property="og:title" content="Ḥamīr atau Ḥumur? Rahsia Jamak dalam al-Qur'an · Peringatan Ulama Siri 16 | AtTartil">
+<meta property="og:description" content="Prof. Dr Fadil Salih as-Samarra'i: al-Qur'an mengkhususkan setiap jamak: ḥamīr dan ḥumur, aʿyun dan ʿuyūn, mayyitūn dan mawtā, quʿūd dan qāʿidūn.">
+<meta property="og:image" content="https://dr-fadhel-bersiri.vercel.app/siri-16-jamak/reel-poster-ms.jpg">
+<link rel="icon" href="attartil-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hutan:#10301f;      /* deep forest */
+  --hijau:#2f7a10;      /* logo green, softened */
+  --daun:#3d9002;       /* logo centre */
+  --lime:#9ad102;       /* logo ring */
+  --kuning:#ffe14d;     /* logo yellow, softened */
+  --kuning-pucat:#fff7cf;
+  --hitam:#141414;
+  --kertas:#fbfaf3;
+  --kad:#ffffff;
+  --lembut:#f1f6e6;
+  --teks:#1f2420;
+  --redup:#5b6658;
+  --garis:#e3e9d6;
+  --ayat:#24600c;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --kertas:#0e1510; --kad:#151e17; --lembut:#1a2a1c; --teks:#ecefe7; --redup:#a7b3a3;
+    --garis:#273626; --ayat:#b5e05a; --kuning-pucat:#2a2711; --hijau:#9ad102;
+  }
+}
+:root[data-theme="dark"]{
+  --kertas:#0e1510; --kad:#151e17; --lembut:#1a2a1c; --teks:#ecefe7; --redup:#a7b3a3;
+  --garis:#273626; --ayat:#b5e05a; --kuning-pucat:#2a2711; --hijau:#9ad102;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--kertas);color:var(--teks);
+  font-family:"Lora",Georgia,serif;font-size:18px;line-height:1.85}
+
+/* language switching */
+.lang-in{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+#lang-ms:checked ~ * .en,#lang-ms:checked ~ .en{display:none!important}
+#lang-en:checked ~ * .ms,#lang-en:checked ~ .ms{display:none!important}
+
+/* TOP BAR */
+.bar{position:sticky;top:0;z-index:10;background:rgba(16,48,31,.94);backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);border-bottom:3px solid var(--lime)}
+.bar .in{max-width:780px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:10px}
+.bar img{width:38px;height:38px;border-radius:50%;flex:none}
+.bar .nm{color:#fff;font-family:"Inter",system-ui,sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.06em;line-height:1.25;flex:1;min-width:0}
+.bar .nm small{display:block;color:var(--kuning);font-weight:500;letter-spacing:.04em}
+.toggle{display:flex;background:#0a1f14;border:1px solid #2c5a1b;border-radius:999px;padding:3px;flex:none}
+.toggle label{display:inline-flex;line-height:normal;align-items:center;user-select:none;-webkit-user-select:none;appearance:none;border:0;background:transparent;color:#cfe3c4;font-family:"Inter",system-ui,sans-serif;
+  font-weight:600;font-size:.8rem;padding:6px 13px;border-radius:999px;cursor:pointer;min-height:32px}
+#lang-ms:checked ~ * .toggle label[for="lang-ms"],#lang-en:checked ~ * .toggle label[for="lang-en"]{background:var(--kuning);color:var(--hitam)}
+#lang-ms:focus-visible ~ * .toggle label[for="lang-ms"],#lang-en:focus-visible ~ * .toggle label[for="lang-en"]{outline:2px solid var(--lime);outline-offset:2px}
+
+/* HERO */
+header.hero{position:relative;overflow:hidden;color:#fff;text-align:center;
+  background:radial-gradient(110% 80% at 50% 0%,#2f6a17 0%,#16402a 55%,#0d2618 100%);padding:44px 16px 54px}
+header.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;
+  border:2px solid rgba(154,209,2,.18);left:50%;top:-250px;transform:translateX(-50%)}
+header.hero::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+  border:2px solid rgba(255,225,77,.14);left:50%;top:-170px;transform:translateX(-50%)}
+.hero .logo{position:relative;z-index:1;width:112px;height:112px;margin:0 auto 18px;border-radius:50%;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero .tag{position:relative;z-index:1;display:inline-block;font-family:"Inter",system-ui,sans-serif;font-size:.72rem;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--hitam);background:var(--kuning);padding:3px 12px;border-radius:999px}
+.hero .ar-big{position:relative;z-index:1;font-family:"Amiri",serif;font-size:2.3rem;line-height:1.6;color:var(--kuning);margin:16px 0 0}
+.hero h1{position:relative;z-index:1;font-weight:600;font-size:2rem;line-height:1.3;margin:8px 0 10px}
+.hero p.sub{position:relative;z-index:1;font-style:italic;color:#dcead2;margin:0 auto;max-width:540px;font-size:1.02rem}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px}
+.ar{font-family:"Amiri",serif;direction:rtl;line-height:2.1}
+.ayat{font-family:"Amiri Quran","Amiri",serif;direction:rtl;font-size:1.55rem;line-height:2.35;color:var(--ayat);text-align:center;margin:.3em 0 .5em}
+
+section{margin-top:44px}
+h2{font-size:1.32rem;color:var(--teks);margin:0 0 14px;display:flex;align-items:center;gap:12px;line-height:1.35}
+h2 .no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--hutan);color:var(--kuning);
+  font-family:"Inter",system-ui,sans-serif;font-size:.9rem;display:grid;place-items:center;font-weight:600;
+  box-shadow:0 0 0 3px var(--lime)}
+.pembuka{font-size:1.14rem;font-style:italic;margin:40px 0 0;padding:20px 22px;border-radius:14px;
+  background:var(--kuning-pucat);border-left:5px solid var(--kuning);position:relative}
+.label{display:inline-block;font-family:"Inter",system-ui,sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  padding:3px 11px;border-radius:999px;margin-bottom:10px}
+.l-video{background:var(--hutan);color:var(--kuning)}
+.l-ayat{background:var(--lembut);color:var(--hijau);border:1px solid var(--garis)}
+.l-ulama{background:var(--kuning);color:var(--hitam)}
+.l-renung{background:rgba(255,225,77,.16);color:var(--kuning);border:1px solid rgba(255,225,77,.4)}
+.nota-kecil{font-size:.9rem;color:var(--redup)}
+mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.55) 58%);color:inherit;padding:0 2px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.28) 58%)}}
+:root[data-theme="dark"] mark{background:linear-gradient(transparent 58%,rgba(255,225,77,.28) 58%)}
+
+.video{margin:4px auto 22px;max-width:360px;background:var(--hutan);border-radius:20px;padding:10px;
+  box-shadow:0 10px 26px rgba(16,48,31,.18),0 0 0 3px var(--lime)}
+.video video{display:block;width:100%;height:auto;max-height:70vh;border-radius:12px;background:#000}
+.video p{margin:8px 4px 2px;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;color:#cfe3c4;line-height:1.45;text-align:center}
+.video p b{color:var(--kuning);font-weight:600}
+.penceramah{background:var(--kad);border:1px solid var(--garis);border-left:5px solid var(--lime);border-radius:12px;
+  padding:12px 16px;margin:0 0 18px;font-size:.92rem;line-height:1.7}
+.penceramah p{margin:0}
+.sertai{margin-top:44px;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#2f6a17 0%,#16402a 55%,#0d2618 100%);
+  color:#fff;text-align:center;padding:30px 20px 26px;position:relative}
+.sertai::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:2px solid rgba(154,209,2,.25);
+  left:50%;top:-150px;transform:translateX(-50%)}
+.sertai img{position:relative;width:92px;height:92px;border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.sertai h2{display:block;color:#fff;font-size:1.45rem;margin:14px 0 6px}
+.sertai .lead{color:#dcead2;margin:0 auto 16px;max-width:520px;font-size:1rem}
+.sertai ul{list-style:none;padding:0;margin:0 auto 20px;max-width:420px;text-align:left;font-size:.98rem}
+.sertai li{position:relative;padding:5px 0 5px 28px}
+.sertai li::before{content:"";position:absolute;left:4px;top:15px;width:11px;height:11px;border-radius:50%;background:var(--kuning)}
+.sertai .harga{font-family:"Inter",system-ui,sans-serif;color:var(--lime);font-weight:600;margin:0 0 16px;font-size:.92rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cta a{font-family:"Inter",system-ui,sans-serif;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 20px;
+  font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.cta .utama{background:var(--kuning);color:var(--hitam)}
+.cta .kedua{background:transparent;color:#fff;border:2px solid var(--lime)}
+.cta a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sosial{margin-top:18px;font-family:"Inter",system-ui,sans-serif;font-size:.82rem;color:#cfe3c4}
+.sosial a{color:var(--kuning);text-decoration:none;margin:0 4px;white-space:nowrap;display:inline-block;padding:4px 0}
+.kontras{background:var(--kad);border:1px solid var(--garis);border-radius:14px;padding:14px 16px;margin:12px 0;
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}
+.kontras div{border-radius:10px;padding:8px}
+.kontras .ya{background:var(--lembut)}
+.kontras .tidak .ar{opacity:.7}
+.kontras .ar{font-size:1.35rem;margin:0;line-height:1.7}
+.kontras .ya .ar{color:var(--ayat)}
+.kontras small{display:block;font-size:.82rem;color:var(--redup);line-height:1.4}
+
+.kisah{background:var(--kad);border:1px solid var(--garis);border-radius:18px;padding:0;margin:20px 0;overflow:hidden;
+  box-shadow:0 6px 18px rgba(16,48,31,.06)}
+.kisah .kepala{display:flex;gap:14px;align-items:center;padding:16px 20px;background:var(--hutan);color:#fff}
+.kisah .ikon{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.35rem;
+  background:#0a1f14;box-shadow:0 0 0 2px var(--lime)}
+.kisah h3{margin:0;font-size:1.1rem;line-height:1.35;color:#fff}
+.kisah .susah{font-size:.86rem;color:#cfe3c4;line-height:1.5}
+.kisah .susah b{color:var(--kuning)}
+.kisah .isi{padding:18px 20px 20px}
+.terj{font-size:.98rem;color:var(--redup);text-align:center;margin:0 0 4px}
+.ref{font-family:"Inter",system-ui,sans-serif;font-size:.76rem;font-weight:500;color:var(--hijau);text-align:center;letter-spacing:.03em}
+.pisah{height:1px;background:var(--garis);margin:16px 0}
+.pengajaran{background:var(--kuning-pucat);border-radius:12px;padding:12px 16px;margin-top:16px;font-size:.98rem;border-left:4px solid var(--kuning)}
+
+.kunci{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:640px){.kunci{grid-template-columns:repeat(4,1fr)}}
+.kunci div{background:var(--kad);border:1px solid var(--garis);border-top:4px solid var(--lime);border-radius:12px;padding:12px 10px;text-align:center}
+.kunci .ar{font-size:1.7rem;color:var(--ayat);line-height:1.5;margin:0}
+.kunci span{display:block;font-size:.86rem;color:var(--redup);line-height:1.45}
+.kunci b{color:var(--teks)}
+
+ul.pandangan{list-style:none;padding:0;margin:0 0 6px}
+ul.pandangan li{position:relative;padding:8px 0 8px 28px;border-bottom:1px dashed var(--garis)}
+ul.pandangan li:last-child{border-bottom:0}
+ul.pandangan li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:10px;border-radius:50%;
+  background:var(--lime);box-shadow:0 0 0 3px rgba(154,209,2,.25)}
+
+blockquote{margin:16px 0;background:var(--kad);border:1px solid var(--garis);border-right:5px solid var(--daun);
+  border-radius:14px;padding:16px 18px}
+blockquote .ar{font-size:1.25rem;margin:0;color:var(--teks)}
+blockquote .tr{font-size:.98rem;margin:8px 0 8px;padding-top:8px;border-top:1px dashed var(--garis)}
+blockquote cite{display:block;font-style:normal;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;color:var(--redup);line-height:1.55}
+
+.renung{background:linear-gradient(160deg,#16402a 0%,#0d2618 70%,#0a1d12 100%);color:#eef3ea;border-radius:20px;
+  padding:28px 22px;position:relative;overflow:hidden}
+.renung::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;
+  border:2px solid rgba(255,225,77,.18)}
+.renung h2{color:#fff}
+.renung p{margin:0 0 14px;position:relative;z-index:1}
+.renung p:last-child{margin:0;font-size:1.08rem}
+.renung em{color:var(--kuning);font-style:normal}
+
+ol.muhasabah{counter-reset:m;list-style:none;padding:0;margin:0}
+ol.muhasabah li{counter-increment:m;position:relative;padding:12px 14px 12px 52px;margin-bottom:10px;background:var(--kad);
+  border:1px solid var(--garis);border-radius:12px}
+ol.muhasabah li::before{content:counter(m);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;
+  background:var(--kuning);color:var(--hitam);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;display:grid;place-items:center}
+ul.amal{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.amal li{background:var(--lembut);border-radius:12px;padding:12px 16px;border-left:5px solid var(--daun)}
+ul.amal li b{color:var(--hijau)}
+
+.zikir{text-align:center;margin-top:44px;padding:26px 16px;border-radius:20px;background:var(--kuning-pucat);border:1px solid rgba(255,225,77,.6)}
+.zikir .ar{font-size:2.1rem;color:var(--ayat);margin:0;line-height:1.7}
+.zikir p{color:var(--redup);font-style:italic;margin:2px 0 0}
+
+footer{margin-top:44px;padding-top:18px;border-top:3px solid var(--hutan);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;color:var(--redup);line-height:1.65}
+footer .visi{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:16px;text-align:left}
+footer .visi img{width:46px;height:46px;border-radius:50%}
+footer .visi span{font-family:"Lora",serif;font-style:italic;font-size:1rem;color:var(--teks);line-height:1.4}
+footer .visi b{display:block;font-style:normal;font-family:"Inter",system-ui,sans-serif;font-size:.78rem;color:var(--hijau);letter-spacing:.05em}
+footer ol{padding-left:18px;margin:6px 0 12px}
+
+@media (max-width:520px){
+  body{font-size:17px}
+  .bar .nm{font-size:.7rem}
+  .hero .ar-big{font-size:1.85rem}
+  .hero h1{font-size:1.6rem}
+  .hero .logo{width:96px;height:96px}
+  .ayat{font-size:1.36rem}
+  .kisah .kepala{padding:14px 16px}
+  .kisah .isi{padding:16px}
+}
+
+/* Siri 02: jadual perbandingan */
+.banding{border:1px solid var(--garis);border-radius:14px;overflow:hidden;margin:14px 0 10px;background:var(--kad)}
+.brow{display:grid;grid-template-columns:92px 1fr 1fr;border-top:1px solid var(--garis)}
+.brow:first-child{border-top:0}
+.brow>div{padding:10px 10px;text-align:center}
+.brow>div:first-child{text-align:left;font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;color:var(--hijau);display:flex;align-items:center}
+.brow .ar{display:block;font-family:"Amiri Quran","Amiri",serif;font-size:1.3rem;line-height:1.9;color:var(--ayat);direction:rtl}
+.brow small{display:block;font-family:"Inter",system-ui,sans-serif;font-size:.74rem;line-height:1.35;color:var(--redup)}
+.brow .lebih{background:var(--kuning-pucat)}
+.bhead>div{background:var(--hutan);color:var(--kuning);font-family:"Inter",system-ui,sans-serif;font-size:.8rem;font-weight:600;padding:9px 6px}
+.bhead>div.lebih{background:var(--hutan)}
+.kontras .ya small{display:block;font-family:"Inter",system-ui,sans-serif;font-size:.76rem;color:var(--redup);margin-top:4px}
+.kontras .ya u{text-decoration-color:var(--kuning);text-decoration-thickness:3px;text-underline-offset:6px}
+@media (max-width:420px){.brow{grid-template-columns:70px 1fr 1fr}.brow .ar{font-size:1.12rem}}
+@media print{
+  .bar{position:static}
+  .toggle{display:none}
+  body{background:#fff;font-size:12pt}
+  .kisah,blockquote,.renung,ul.amal li,ol.muhasabah li{break-inside:avoid}
+  header.hero,.renung,.kisah .kepala,.bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.nw{white-space:nowrap}
+@font-face{font-family:'KFGQPC Hafs';font-style:normal;font-weight:400;font-display:swap;src:url(kfgqpc-hafs-v18.ttf) format('truetype')}
+.ayat,.ar-big.q,.zikir .ar.q,.q{font-family:'KFGQPC Hafs','Amiri Quran','Amiri',serif;font-feature-settings:normal}
+.ayat{line-height:2.2}
+.brow .ar.q{font-family:'KFGQPC Hafs','Amiri Quran','Amiri',serif}
+</style>
+</head>
+<body>
+<input type="radio" name="bahasa" id="lang-ms" class="lang-in" checked aria-label="Bahasa Melayu"><input type="radio" name="bahasa" id="lang-en" class="lang-in" aria-label="English">
+
+<div class="bar"><div class="in">
+  <img src="attartil-logo.png" alt="">
+  <div class="nm">ATTARTIL QURANIC INSTITUTE<small><span class="ms">Nota Renungan</span><span class="en">Reflection Notes</span></small></div>
+  <div class="toggle" role="group" aria-label="Bahasa / Language">
+    <label for="lang-en">EN</label>
+    <label for="lang-ms">BM</label>
+  </div>
+</div></div>
+
+<header class="hero">
+  <img class="logo" src="attartil-logo.png" alt="AtTartil Quranic Institute">
+  <div><span class="tag"><span class="ms">Peringatan Ulama · Siri 16</span><span class="en">Scholars' Reminders · Episode 16</span></span></div>
+  <p class="ar-big q">لَصَوۡتُ ٱلۡحَمِيرِ<br>كَأَنَّهُمۡ حُمُرٞ</p>
+  <h1><span class="ms">Ḥamīr atau Ḥumur? Rahsia Jamak dalam <span class="nw">al-Qur'an</span></span><span class="en">Ḥamīr or Ḥumur? The Secret of Plurals in the Qur'an</span></h1>
+  <p class="sub ms">Satu kata, dua jamak (kata banyak). Dalam bahasa Arab kedua-duanya sama, tetapi <span class="nw">al-Qur'an</span> memberi setiap satu tempatnya sendiri.</p>
+  <p class="sub en">One word, two plurals. In Arabic the two are the same, yet the Qur'an gives each one its own place.</p>
+</header>
+
+<main class="wrap">
+
+  <p class="pembuka ms">Luqman menasihati anaknya supaya merendahkan suara, kerana seburuk-buruk suara ialah suara <span class="nw">«al-ḥamīr»</span> (keldai). Dalam surah <span class="nw">al-Muddaththir</span> pula, orang yang lari daripada peringatan diumpamakan seperti «ḥumur» yang lari daripada singa. Kedua-dua kata itu jamak bagi «ḥimār» (keldai). Kenapa <span class="nw">al-Qur'an</span> tidak menggunakan satu kata sahaja? Menurut Dr Fadil, <b><span class="nw">al-Qur'an</span> mengkhususkan setiap jamak untuk satu makna.</b></p>
+  <p class="pembuka en">Luqman advises his son to lower his voice, for the ugliest of voices is the voice of <span class="nw">“al-ḥamīr”</span> (donkeys). In Surah <span class="nw">al-Muddaththir,</span> those who flee from the reminder are likened to “ḥumur” fleeing from a lion. Both words are plurals of “ḥimār” (donkey). Why does the Qur'an not use just one? According to Dr Fadil, <b>the Qur'an keeps each plural for one meaning.</b></p>
+
+  <section>
+    <span class="label l-video"><span class="ms">Inti video</span><span class="en">From the video</span></span>
+    <figure class="video">
+      <video class="ms" controls playsinline preload="metadata" poster="reel-poster-ms.jpg">
+        <source src="video-ms.mp4" type="video/mp4">
+      </video>
+      <video class="en" controls playsinline preload="metadata" poster="reel-poster-en.jpg">
+        <source src="video-en.mp4" type="video/mp4">
+      </video>
+      <p><b class="q">ٱلۡحَمِيرِ · حُمُرٞ</b><br><span class="ms">Peringatan Ulama · Siri 16 · Prof. Dr Fadil Salih <span class="nw">as-Samarra'i</span><br>Bahasa Arab, sari kata Melayu · 3&nbsp;min&nbsp;28&nbsp;s</span><span class="en">Scholars' Reminders · Episode 16 · Prof. Dr Fadil Salih <span class="nw">al-Samarra'i</span><br>Arabic, English subtitles · 3&nbsp;min&nbsp;28&nbsp;s</span></p>
+    </figure>
+    <div class="penceramah">
+      <p class="ms"><b>Penceramah: Prof. Dr Fadil Salih <span class="nw">as-Samarra'i</span></b> (lahir 1933, Samarra, Iraq). PhD bahasa Arab, Universiti Ain Shams, Kaherah (1968); bekas profesor nahu di Universiti Baghdad selama kira-kira 40 tahun; ahli <span class="nw">al-Majma'</span> <span class="nw">al-'Ilmi</span> <span class="nw">al-'Iraqi</span> (Akademi Sains Iraq); pengarang <i>Ma'ani <span class="nw">an-Nahw</span></i> (Makna-makna Nahu) dan <i><span class="nw">at-Ta'bir</span> <span class="nw">al-Qur'ani</span></i> (Gaya Pengungkapan <span class="nw">al-Qur'an);</span> dikenali melalui rancangan TV <i>Lamasat Bayaniyyah</i> (Sentuhan Keindahan Bahasa).</p>
+      <p class="en"><b>Speaker: Prof. Dr Fadil Salih <span class="nw">al-Samarra'i</span></b> (b. 1933, Samarra, Iraq). PhD in Arabic language, Ain Shams University, Cairo (1968); former professor of grammar at the University of Baghdad for about 40 years; member of the Iraqi Academy of Sciences (<span class="nw">al-Majma'</span> <span class="nw">al-'Ilmi</span> <span class="nw">al-'Iraqi);</span> author of <i>Ma'ani <span class="nw">al-Nahw</span></i> and <i><span class="nw">al-Ta'bir</span> <span class="nw">al-Qur'ani</span></i>; widely known through the TV programme <i>Lamasat Bayaniyya</i>.</p>
+    </div>
+    <p class="ms">Huraian dalam klip (Dr Fadil bersama pengacara rancangan), ringkasnya: <mark><b>«ḥamīr» dan «ḥumur» kedua-duanya jamak «ḥimār», dan bahasa Arab tidak membezakannya. Tetapi <span class="nw">al-Qur'an</span> menggunakan «ḥamīr» untuk keldai jinak dan «ḥumur» untuk keldai liar. Begitu juga beberapa jamak lain: setiap satu dikhususkan untuk satu makna. Ini antara keistimewaan penggunaan <span class="nw">al-Qur'an.</span></b></mark></p>
+    <p class="en">The explanation in the clip (Dr Fadil with the programme host), in short: <mark><b>“ḥamīr” and “ḥumur” are both plurals of “ḥimār”, and Arabic does not distinguish them. But the Qur'an uses “ḥamīr” for domestic donkeys and “ḥumur” for wild ones. The same holds for several other plurals: each is kept for one meaning. This is one of the special features of Qur'anic usage.</b></mark></p>
+    <div class="banding" role="table" aria-label="Perbandingan / Comparison">
+      <div class="brow bhead" role="row"><div></div><div><span class="ms">Jamak pertama</span><span class="en">First plural</span></div><div><span class="ms">Jamak kedua</span><span class="en">Second plural</span></div></div>
+      <div class="brow" role="row"><div><span class="ms">Keldai</span><span class="en">Donkey</span></div><div><span class="ar">حَمِير</span><small><span class="ms">ḥamīr: keldai jinak</span><span class="en">ḥamīr: domestic donkeys</span></small></div><div><span class="ar">حُمُر</span><small><span class="ms">ḥumur: keldai liar</span><span class="en">ḥumur: wild donkeys</span></small></div></div>
+      <div class="brow" role="row"><div><span class="ms">Mata</span><span class="en">Eye</span></div><div><span class="ar">أَعْيُن</span><small><span class="ms">aʿyun: mata yang melihat; penjagaan</span><span class="en">aʿyun: seeing eyes; care</span></small></div><div><span class="ar">عُيُون</span><small><span class="ms">ʿuyūn: mata air</span><span class="en">ʿuyūn: springs of water</span></small></div></div>
+      <div class="brow" role="row"><div><span class="ms">Mati</span><span class="en">Dead</span></div><div><span class="ar">مَيِّتُون</span><small><span class="ms">mayyitūn: yang belum mati (akan mati)</span><span class="en">mayyitūn: not yet dead (will die)</span></small></div><div><span class="ar">مَوْتَى</span><small><span class="ms">mawtā: yang benar-benar telah mati</span><span class="en">mawtā: those who have actually died</span></small></div></div>
+      <div class="brow" role="row"><div><span class="ms">Duduk</span><span class="en">Sitting</span></div><div><span class="ar">قُعُود</span><small><span class="ms">quʿūd: duduk yang sebenar</span><span class="en">quʿūd: actual sitting</span></small></div><div><span class="ar">قَاعِدُون</span><small><span class="ms">qāʿidūn: yang tidak turut berjihad</span><span class="en">qāʿidūn: those who stay back from jihad</span></small></div></div>
+    </div>
+    <p class="nota-kecil ms">Jadual ini meringkaskan huraian Dr Fadil dalam klip. Tajuk pada skrin klip menulis pasangan ketiga sebagai <bdi lang="ar">(مَيِّتُونَ) (أَمْوَات)</bdi>; dalam huraiannya beliau menyebut tiga jamak: <span class="nw">«al-mawtā»,</span> <span class="nw">«al-amwāt»</span> dan <span class="nw">«al-mayyitūn».</span></p>
+    <p class="nota-kecil en">This table summarises Dr Fadil's explanation in the clip. The on-screen title writes the third pair as <bdi lang="ar">(مَيِّتُونَ) (أَمْوَات)</bdi>; in his explanation he mentions three plurals: <span class="nw">“al-mawtā”,</span> <span class="nw">“al-amwāt”</span> and <span class="nw">“al-mayyitūn”.</span></p>
+  </section>
+
+  <section>
+    <h2><span class="no">1</span><span class="ms">Satu Haiwan, Dua Jamak</span><span class="en">One Animal, Two Plurals</span></h2>
+    <article class="kisah">
+      <div class="kepala"><div class="ikon">🏡</div>
+        <div><h3><span class="ms"><span class="nw">«Al-ḥamīr»:</span> keldai yang hidup bersama manusia</span><span class="en"><span class="nw">“Al-ḥamīr”:</span> the donkeys that live among people</span></h3>
+        <div class="susah"><span class="ms">dua tempat: <b>Luqmān 31:19, <span class="nw">an-Naḥl</span> 16:8</b></span><span class="en">two places: <b>Luqmān 31:19, <span class="nw">al-Naḥl</span> 16:8</b></span></div></div></div>
+      <div class="isi">
+        <span class="label l-ayat"><span class="ms">Ayat</span><span class="en">Verses</span></span>
+        <p class="ayat">وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ <mark>لَصَوۡتُ ٱلۡحَمِيرِ</mark> ﴿١٩﴾</p>
+        <p class="terj ms">"Dan sederhanakanlah langkahmu semasa berjalan, juga rendahkanlah suaramu (semasa berkata-kata), sesungguhnya seburuk-buruk suara ialah suara keldai".</p>
+        <p class="terj en">“And walk at a moderate pace, and lower your voice (when speaking); truly the ugliest of voices is the voice of the donkey.”</p>
+        <p class="ref">Luqmān 31:19</p>
+        <div class="pisah"></div>
+        <p class="ayat">وَٱلۡخَيۡلَ وَٱلۡبِغَالَ <mark>وَٱلۡحَمِيرَ</mark> لِتَرۡكَبُوهَا وَزِينَةٗۚ وَيَخۡلُقُ مَا لَا تَعۡلَمُونَ ﴿٨﴾</p>
+        <p class="terj ms">Dan (Allah menjadikan) kuda dan baghal serta keldai untuk kamu menunggangnya, dan untuk menjadi perhiasan; dan Ia menjadikan apa yang kamu tidak mengetahuinya.</p>
+        <p class="terj en">And (Allah created) horses, mules and donkeys for you to ride, and as an adornment; and He creates what you do not know.</p>
+        <p class="ref"><span class="ms"><span class="nw">an-Naḥl</span> 16:8</span><span class="en"><span class="nw">al-Naḥl</span> 16:8</span></p>
+        <div class="pengajaran ms">💡 <b>Perhatikan:</b> dalam kedua-dua ayat, keldai itu haiwan yang dekat dengan manusia: ditunggang, dijadikan perhiasan, dan suaranya didengar setiap hari. Inilah keldai jinak.</div>
+        <div class="pengajaran en">💡 <b>Notice:</b> in both verses the donkey is an animal close to people: ridden, kept as an adornment, its voice heard every day. This is the domestic donkey.</div>
+      </div>
+    </article>
+    <article class="kisah">
+      <div class="kepala"><div class="ikon">🦁</div>
+        <div><h3><span class="ms">«Ḥumur»: keldai liar yang lari daripada singa</span><span class="en">“Ḥumur”: wild donkeys fleeing from a lion</span></h3>
+        <div class="susah"><span class="ms">satu tempat: <b><span class="nw">al-Muddaththir</span> 74:50</b></span><span class="en">one place: <b><span class="nw">al-Muddaththir</span> 74:50</b></span></div></div></div>
+      <div class="isi">
+        <span class="label l-ayat"><span class="ms">Ayat</span><span class="en">Verses</span></span>
+        <p class="ayat">فَمَا لَهُمۡ عَنِ ٱلتَّذۡكِرَةِ مُعۡرِضِينَ ﴿٤٩﴾ كَأَنَّهُمۡ <mark>حُمُرٞ</mark> مُّسۡتَنفِرَةٞ ﴿٥٠﴾ فَرَّتۡ مِن قَسۡوَرَةِۭ ﴿٥١﴾</p>
+        <p class="terj ms">(Kalau demikianlah halnya orang-orang yang bersalah), maka mengapa mereka berpaling lari dari peringatan (<span class="nw">Al-Quran)?</span> Seolah-olah mereka sekawan keldai liar yang lari, Melarikan diri (ketakutan) dari singa!</p>
+        <p class="terj en">(If that is the state of the guilty), then why do they turn and flee from the reminder (the Qur'an)? As though they were a herd of wild donkeys in flight, fleeing (in terror) from a lion!</p>
+        <p class="ref"><span class="nw">al-Muddaththir</span> 74:49–51</p>
+        <div class="pengajaran ms">💡 <b>Perhatikan:</b> keldai dalam ayat ini berada di alam liar dan diburu singa. Sheikh Abdullah Basmeih sendiri menterjemahkannya «keldai liar».</div>
+        <div class="pengajaran en">💡 <b>Notice:</b> the donkeys in this verse are out in the wild, hunted by a lion. Sheikh Abdullah Basmeih's Malay translation itself says “keldai liar” (wild donkeys).</div>
+      </div>
+    </article>
+    <p class="nota-kecil ms">Semakan lafaz (AtTartil, melalui carian teks <span class="nw">al-Qur'an):</span> kata <span class="nw">«al-ḥamīr»</span> terdapat di dua tempat sahaja (16:8 dan 31:19), dan «ḥumur» di satu tempat sahaja (74:50). Bilangannya kecil, maka ini satu pemerhatian, bukan kaedah yang disepakati.</p>
+    <p class="nota-kecil en">Word check (AtTartil, by searching the Qur'an text): <span class="nw">“al-ḥamīr”</span> occurs in two places only (16:8 and 31:19), and “ḥumur” in one place only (74:50). The numbers are small, so this is an observation, not an agreed rule.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">2</span><span class="ms">Tiga Pasangan Lagi</span><span class="en">Three More Pairs</span></h2>
+    <p class="ms">Dr Fadil kemudian menyebut tiga contoh lain daripada <span class="nw">al-Qur'an.</span></p>
+    <p class="en">Dr Fadil then gives three more examples from the Qur'an.</p>
+    <article class="kisah">
+      <div class="kepala"><div class="ikon">👁️</div>
+        <div><h3><span class="ms">«Aʿyun» dan «ʿuyūn»</span><span class="en">“Aʿyun” and “ʿuyūn”</span></h3>
+        <div class="susah"><span class="ms">mufrad (tunggal): <b>ʿayn</b> (mata; mata air)</span><span class="en">singular: <b>ʿayn</b> (eye; spring)</span></div></div></div>
+      <div class="isi">
+        <p class="ayat">وَٱصۡبِرۡ لِحُكۡمِ رَبِّكَ فَإِنَّكَ <mark>بِأَعۡيُنِنَاۖ</mark> وَسَبِّحۡ بِحَمۡدِ رَبِّكَ حِينَ تَقُومُ ﴿٤٨﴾</p>
+        <p class="terj ms">Dan (dengan yang demikian) bersabarlah (wahai Muhammad) menerima hukum Tuhanmu (memberi tempoh kepada mereka), kerana sesungguhnya engkau tetap terselamat dalam pemuliharaan serta pengawasan Kami; dan bertasbihlah dengan memuji Tuhanmu semasa engkau bangun.</p>
+        <p class="terj en">And (so) be patient (O Muhammad) with the decree of your Lord (in giving them respite), for truly you remain safe under Our care and watch; and glorify your Lord with praise when you rise.</p>
+        <p class="ref"><span class="ms"><span class="nw">aṭ-Ṭūr</span> 52:48</span><span class="en"><span class="nw">al-Ṭūr</span> 52:48</span></p>
+        <div class="pisah"></div>
+        <p class="ayat">إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّٰتٖ <mark>وَعُيُونٍ</mark> ﴿٤٥﴾</p>
+        <p class="terj ms">Sesungguhnya orang-orang yang bertaqwa adalah ditempatkan di dalam beberapa taman Syurga, dengan matair-matair terpancar padanya.</p>
+        <p class="terj en">Truly the God-fearing are placed in gardens of Paradise, with springs gushing in them.</p>
+        <p class="ref"><span class="nw">al-Ḥijr</span> 15:45</p>
+        <div class="pengajaran ms">💡 <b>Perhatikan:</b> menurut Dr Fadil, «ʿuyūn» dalam <span class="nw">al-Qur'an</span> hanya untuk mata air; mata yang melihat, dan juga makna penjagaan, hanya dijamakkan sebagai «aʿyun».</div>
+        <div class="pengajaran en">💡 <b>Notice:</b> according to Dr Fadil, “ʿuyūn” in the Qur'an is only for springs of water; the seeing eye, and also the sense of care, is pluralised only as “aʿyun”.</div>
+      </div>
+    </article>
+    <p class="nota-kecil ms">Semakan lafaz (AtTartil): «ʿuyūn» terdapat di 10 tempat (15:45, 26:57, 26:134, 26:147, 36:34, 44:25, 44:52, 51:15, 54:12, 77:41), semuanya dengan makna mata air; «aʿyun» terdapat dalam 21 ayat, dan tiada satu pun bermakna mata air.</p>
+    <p class="nota-kecil en">Word check (AtTartil): “ʿuyūn” occurs in 10 places (15:45, 26:57, 26:134, 26:147, 36:34, 44:25, 44:52, 51:15, 54:12, 77:41), all meaning springs of water; “aʿyun” occurs in 21 verses, and none of them means springs.</p>
+    <article class="kisah">
+      <div class="kepala"><div class="ikon">⏳</div>
+        <div><h3><span class="ms">«Mayyitūn» dan «mawtā»</span><span class="en">“Mayyitūn” and “mawtā”</span></h3>
+        <div class="susah"><span class="ms">mufrad (tunggal): <b>mayyit</b> (orang mati)</span><span class="en">singular: <b>mayyit</b> (a dead person)</span></div></div></div>
+      <div class="isi">
+        <p class="ayat">إِنَّكَ مَيِّتٞ وَإِنَّهُم <mark>مَّيِّتُونَ</mark> ﴿٣٠﴾</p>
+        <p class="terj ms">Sesungguhnya engkau (wahai Muhammad) akan mati, dan sesungguhnya mereka juga akan mati.</p>
+        <p class="terj en">Truly you (O Muhammad) will die, and truly they too will die.</p>
+        <p class="ref"><span class="ms"><span class="nw">az-Zumar</span> 39:30</span><span class="en"><span class="nw">al-Zumar</span> 39:30</span></p>
+        <div class="pengajaran ms">💡 <b>Perhatikan:</b> ketika ayat ini turun, Nabi ﷺ dan kaumnya masih hidup. Menurut Dr Fadil, «mayyitūn» dalam <span class="nw">al-Qur'an</span> digunakan untuk orang yang belum mati, manakala yang benar-benar telah mati disebut dengan jamak yang lain.</div>
+        <div class="pengajaran en">💡 <b>Notice:</b> when this verse was revealed, the Prophet ﷺ and his people were still alive. According to Dr Fadil, “mayyitūn” in the Qur'an is used for those who have not yet died, while those who have actually died are named with another plural.</div>
+      </div>
+    </article>
+    <p class="nota-kecil ms">Semakan lafaz (AtTartil): bentuk «mayyitūn / mayyitīn» terdapat di tiga tempat (23:15, 37:58, 39:30), dan ketiga-tiganya tentang orang yang masih hidup ketika disebut. Pada 37:58 yang berkata ialah ahli syurga: mereka hidup ketika berkata, dan menafikan kematian lagi selepas «kematian yang pertama» (37:59).</p>
+    <p class="nota-kecil ms">Catatan AtTartil: «mawtā» kadangkala dipakai sebagai perumpamaan bagi orang kafir yang masih hidup (6:36; Ibn Kathir, <i>Tafsir</i>, <span class="nw">3/532</span>, Shamela), dan «amwāt» pada 2:28 merujuk keadaan sebelum hidup. Maka pembezaan ini ialah pemerhatian umum Dr Fadil, bukan tanpa pengecualian.</p>
+    <p class="nota-kecil en">Word check (AtTartil): the form “mayyitūn / mayyitīn” occurs in three places (23:15, 37:58, 39:30), and all three speak of people who were still alive at the time. At 37:58 the speakers are people of Paradise: they are alive as they speak, and are denying any further death after “the first death” (37:59).</p>
+    <p class="nota-kecil en">AtTartil's note: “mawtā” is sometimes used as a likeness for disbelievers who are still alive (6:36; Ibn Kathir, <i>Tafsir</i>, <span class="nw">3/532</span>, Shamela), and “amwāt” at 2:28 refers to the state before life. So this distinction is Dr Fadil's general observation, not one without exceptions.</p>
+    <article class="kisah">
+      <div class="kepala"><div class="ikon">🪑</div>
+        <div><h3><span class="ms">«Quʿūd» dan «qāʿidūn»</span><span class="en">“Quʿūd” and “qāʿidūn”</span></h3>
+        <div class="susah"><span class="ms">mufrad (tunggal): <b>qāʿid</b> (orang yang duduk)</span><span class="en">singular: <b>qāʿid</b> (one who sits)</span></div></div></div>
+      <div class="isi">
+        <p class="ayat">إِذۡ هُمۡ عَلَيۡهَا <mark>قُعُودٞ</mark> ﴿٦﴾</p>
+        <p class="terj ms">(Mereka dilaknat) ketika mereka duduk di kelilingnya,</p>
+        <p class="terj en">(They were cursed) as they sat around it,</p>
+        <p class="ref"><span class="nw">al-Burūj</span> 85:6</p>
+        <div class="pisah"></div>
+        <p class="ayat">قَالُواْ يَٰمُوسَىٰٓ إِنَّا لَن نَّدۡخُلَهَآ أَبَدٗا مَّا دَامُواْ فِيهَا فَٱذۡهَبۡ أَنتَ وَرَبُّكَ فَقَٰتِلَآ إِنَّا هَٰهُنَا <mark>قَٰعِدُونَ</mark> ﴿٢٤﴾</p>
+        <p class="terj ms">Mereka (menolak dengan) berkata: "Wahai Musa, sesungguhnya kami tidak akan memasuki negeri itu selama-lamanya selagi kaum itu masih berada di dalamnya; oleh itu pergilah engkau bersama Tuhanmu dan perangilah mereka. Sebenarnya kami di sinilah duduk menunggu".</p>
+        <p class="terj en">They (refused and) said: “O Musa, we will never enter that land as long as those people remain in it; so go, you and your Lord, and fight them. In truth, right here is where we will sit and wait.”</p>
+        <p class="ref"><span class="nw">al-Mā'idah</span> 5:24</p>
+        <div class="pengajaran ms">💡 <b>Perhatikan:</b> menurut Dr Fadil, «quʿūd» untuk duduk yang sebenar, iaitu lawan berdiri; «qāʿidūn» pula hanya untuk mereka yang tidak turut berjihad.</div>
+        <div class="pengajaran en">💡 <b>Notice:</b> according to Dr Fadil, “quʿūd” is for actual sitting, the opposite of standing; “qāʿidūn” is only for those who stay back from jihad.</div>
+      </div>
+    </article>
+    <p class="nota-kecil ms">Semakan lafaz (AtTartil): jamak «quʿūd» terdapat pada 3:191, 4:103 dan 85:6; <span class="nw">«al-qāʿidūn</span> / <span class="nw">al-qāʿidīn»</span> pada 4:95, 5:24, 9:46 dan 9:86, semuanya tentang tidak keluar berperang. Kata <span class="nw">«bil-quʿūd»</span> pada 9:83 ialah maṣdar (kata nama perbuatan: «duduk tidak keluar»), bukan jamak.</p>
+    <p class="nota-kecil en">Word check (AtTartil): the plural “quʿūd” occurs at 3:191, 4:103 and 85:6; <span class="nw">“al-qāʿidūn</span> / <span class="nw">al-qāʿidīn”</span> at 4:95, 5:24, 9:46 and 9:86, all about staying back from fighting. The word <span class="nw">“bil-quʿūd”</span> at 9:83 is a maṣdar (verbal noun: “staying behind”), not a plural.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">3</span><span class="ms">Bahasa Arab Sendiri Bagaimana?</span><span class="en">What About Arabic Itself?</span></h2>
+    <p class="ms">Pengacara bertanya: adakah bahasa Arab sendiri membezakan «ḥamīr» dan «ḥumur»? Dr Fadil menjawab: tidak. Kedua-duanya jamak «ḥimār»; pembezaan ini khas pada penggunaan <span class="nw">al-Qur'an.</span> Buktinya, kata beliau, hadis menggunakan <span class="nw">«al-ḥumur</span> <span class="nw">al-ahliyyah»</span> untuk keldai jinak:</p>
+    <p class="en">The host asks: does Arabic itself distinguish “ḥamīr” from “ḥumur”? Dr Fadil answers: no. Both are plurals of “ḥimār”; the distinction is particular to Qur'anic usage. As evidence, he says, the hadith uses <span class="nw">“al-ḥumur</span> <span class="nw">al-ahliyyah”</span> for domestic donkeys:</p>
+    <blockquote>
+      <p class="ar q"><b><bdi lang="ar">أَنَّ رَسُولَ اللهِ ﷺ نَهَى يَوْمَ خَيْبَرَ عَنْ لُحُومِ الْحُمُرِ الْأَهْلِيَّةِ</bdi></b></p>
+      <p class="tr ms">"Bahawa Rasulullah ﷺ melarang, pada hari Khaibar, daripada daging keldai jinak."</p>
+      <p class="tr en">"That the Messenger of Allah ﷺ forbade, on the day of Khaybar, the meat of domestic donkeys."</p>
+      <cite><span class="ms">Riwayat <span class="nw">al-Bukhari,</span> no. 4217, daripada Ibn ʿUmar,</span><span class="en">Reported by <span class="nw">al-Bukhari,</span> no. 4217, from Ibn ʿUmar,</span> <i>Ṣaḥīḥ <span class="nw">al-Bukhārī</span></i> (<span class="ms">cetakan <span class="nw">as-Sulṭāniyyah</span></span><span class="en"><span class="nw">al-Sulṭāniyyah</span> edition</span>), <span class="nw">5/136</span> (Shamela). <span class="ms">Riwayat ini dipilih oleh AtTartil sebagai contoh lafaz; Dr Fadil tidak menyebut riwayat tertentu. Ia dinukil untuk lafaznya sahaja, bukan sebagai perbincangan hukum.</span><span class="en">AtTartil chose this narration as an example of the wording; Dr Fadil does not name a particular narration. It is quoted for its wording only, not as a discussion of the ruling.</span></cite>
+    </blockquote>
+    <p class="ms">Namun bahasa Arab sendiri kadangkala mengkhususkan jamak pada kata-kata yang lain. Dr Fadil memberi dua contoh:</p>
+    <p class="en">Yet with other words, Arabic itself does sometimes keep a plural for one meaning. Dr Fadil gives two examples:</p>
+    <div class="kontras">
+      <div class="ya"><p class="ar">خَال ← خِيلَان</p><small><span class="ms">«khāl» dengan makna tahi lalat: jamaknya «khīlān»</span><span class="en">“khāl” meaning a mole (beauty spot): plural “khīlān”</span></small></div>
+      <div class="ya"><p class="ar">خَال ← أَخْوَال</p><small><span class="ms">«khāl» dengan makna bapa saudara sebelah ibu: jamaknya «akhwāl»</span><span class="en">“khāl” meaning a maternal uncle: plural “akhwāl”</span></small></div>
+    </div>
+    <div class="kontras">
+      <div class="ya"><p class="ar">رَاكِب ← رُكْبَان</p><small><span class="ms">«rukbān»: penunggang unta sahaja</span><span class="en">“rukbān”: riders of camels only</span></small></div>
+      <div class="ya"><p class="ar">رَاكِب ← رُكَّاب</p><small><span class="ms">«rukkāb»: umum, untuk kuda, kapal dan lain-lain</span><span class="en">“rukkāb”: general, for horses, ships and the like</span></small></div>
+    </div>
+    <p class="nota-kecil ms">Dua contoh ini (khāl dan rākib) ialah huraian Dr Fadil dalam klip; kami tidak menyemaknya dengan kamus-kamus bahasa untuk nota ini.</p>
+    <p class="nota-kecil en">These two examples (khāl and rākib) are Dr Fadil's explanation in the clip; we have not checked them against the lexicons for these notes.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">4</span><span class="ms">Apa Kata Ulama?</span><span class="en">What the Scholars Say</span></h2>
+    <span class="label l-ulama"><span class="ms">Nukilan · ada perbezaan pandangan</span><span class="en">Quoted · scholars differ</span></span>
+    <p class="ms"><b>(a) «Ḥumur» dalam 74:50 ialah keldai liar.</b> Ini disebut oleh para mufassir (ahli tafsir):</p>
+    <p class="en"><b>(a) “Ḥumur” in 74:50 means wild donkeys.</b> The commentators say so:</p>
+    <blockquote>
+      <p class="ar"><b><bdi lang="ar">أي: كأنهم في نفارهم عن الحق وإعراضهم عنه حمر من حمر الوحش إذا فرَّت ممن يريد صيدها من أسد</bdi></b></p>
+      <p class="tr ms">"Iaitu: mereka, dalam lari dan berpalingnya mereka daripada kebenaran, seolah-olah keldai daripada jenis keldai liar apabila ia lari daripada yang mahu memburunya, iaitu singa."</p>
+      <p class="tr en">"That is: in their bolting from the truth and turning away from it, they are like donkeys of the wild kind when they flee from what seeks to hunt them, a lion."</p>
+      <cite>Ibn Kathir (w./d. 774H), <i>Tafsir <span class="nw">al-Qur'an</span> <span class="nw">al-'Azim</span></i> (ed. Dar Ibn <span class="nw">al-Jawzi),</span> <span class="nw">7/429</span>, <span class="ms">tentang</span><span class="en">on</span> 74:50–51 (Shamela)</cite>
+    </blockquote>
+    <p class="ms">Ibn Kathir menyambung: <b><bdi lang="ar">أو رامٍ، وهو رواية عن ابن عباس، وهو قول الجمهور</bdi></b> (atau pemanah; ini satu riwayat daripada Ibn ʿAbbas dan ialah pendapat jumhur, iaitu kebanyakan ulama). Jadi «qaswarah» ada dua tafsiran: singa (seperti terjemahan Basmeih) atau pemanah yang memburu. Kedua-duanya tidak mengubah makna «ḥumur» sebagai keldai liar.</p>
+    <p class="en">Ibn Kathir continues: <b><bdi lang="ar">أو رامٍ، وهو رواية عن ابن عباس، وهو قول الجمهور</bdi></b> (or an archer; this is one report from Ibn ʿAbbas and is the view of the majority). So “qaswarah” has two readings: a lion (as in Basmeih's translation) or archers who hunt. Neither changes “ḥumur” meaning wild donkeys.</p>
+    <blockquote>
+      <p class="ar"><b><bdi lang="ar">وَالْحُمُرُ: جَمْعُ حِمَارٍ، وَهُوَ الْحِمَارُ الْوَحْشِيُّ، وَهُوَ شَدِيدُ النِّفَارِ إِذَا أَحَسَّ بِصَوْتِ الْقَانِصِ</bdi></b></p>
+      <p class="tr ms">"<span class="nw">«Al-ḥumur»</span> ialah jamak «ḥimār», iaitu keldai liar; ia sangat mudah lari apabila terasa akan bunyi pemburu."</p>
+      <p class="tr en">"<span class="nw">“Al-ḥumur”</span> is the plural of “ḥimār”, namely the wild donkey; it bolts readily when it senses the sound of the hunter."</p>
+      <cite>Ibn ʿAsyur / Ibn ʿAshur (w./d. 1393H), <i><span class="ms"><span class="nw">at-Tahrir</span> wa <span class="nw">at-Tanwir</span></span><span class="en"><span class="nw">al-Tahrir</span> wa <span class="nw">al-Tanwir</span></span></i>, <span class="nw">29/329</span> (Shamela). <span class="ms"><span class="nw">Al-Qurṭubi,</span> <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">19/88</span>, menukil:</span><span class="en"><span class="nw">Al-Qurṭubi,</span> <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">19/88</span>, reports:</span> <bdi lang="ar">قَالَ ابْنُ عَبَّاسٍ: أراد الحمر الوحشية</bdi>.</cite>
+    </blockquote>
+    <p class="ms" style="margin-top:22px"><b>(b) Dari segi bahasa, kedua-duanya jamak «ḥimār».</b></p>
+    <p class="en" style="margin-top:22px"><b>(b) In the language, both are plurals of “ḥimār”.</b></p>
+    <blockquote>
+      <p class="ar"><b><bdi lang="ar">الحِمَار: الحيوان المعروف، وجمعه حَمِير وأَحْمِرَة وحُمُر</bdi></b></p>
+      <p class="tr ms">"<span class="nw">«Al-ḥimār»:</span> haiwan yang dikenali itu; jamaknya «ḥamīr», «aḥmirah» dan «ḥumur»."</p>
+      <p class="tr en">"<span class="nw">“Al-ḥimār”:</span> the well-known animal; its plurals are “ḥamīr”, “aḥmirah” and “ḥumur”."</p>
+      <cite><span class="ms"><span class="nw">Ar-Raghib</span> <span class="nw">al-Asfahani</span></span><span class="en"><span class="nw">Al-Raghib</span> <span class="nw">al-Asfahani</span></span> (w./d. 502H), <i><span class="nw">al-Mufradat</span> fi Gharib <span class="nw">al-Qur'an</span></i>, <span class="ms">hlm.</span><span class="en">p.</span> 256, <span class="ms">entri</span><span class="en">entry</span> <bdi lang="ar">حمر</bdi> (Shamela)</cite>
+    </blockquote>
+    <p class="ms">Para mufassir di atas menerangkan makna «ḥumur» dalam ayat itu. Kesimpulan bahawa <span class="nw">al-Qur'an</span> <i>mengkhususkan</i> «ḥamīr» untuk yang jinak dan «ḥumur» untuk yang liar ialah pemerhatian Dr Fadil terhadap penggunaan <span class="nw">al-Qur'an;</span> kami tidak menemuinya dinyatakan sebagai kaedah dalam kitab-kitab yang kami semak di Shamela.</p>
+    <p class="en">The commentators above explain what “ḥumur” means in that verse. The conclusion that the Qur'an <i>reserves</i> “ḥamīr” for the domestic and “ḥumur” for the wild is Dr Fadil's observation of Qur'anic usage; we did not find it stated as a rule in the books we checked in Shamela.</p>
+    <p class="ms" style="margin-top:22px"><b>(c) «ʿUyūn» dan «aʿyun».</b> Dr Fadil menulis perkara yang sama dalam kitabnya:</p>
+    <p class="en" style="margin-top:22px"><b>(c) “ʿUyūn” and “aʿyun”.</b> Dr Fadil writes the same point in his own book:</p>
+    <blockquote>
+      <p class="ar"><b><bdi lang="ar">ومن ذلك ما اختص به القرآن الكريم في استعمال العيون والأعين. فلم يستعمل العيون إلا لعيون الماء. وقد وردت كلمة (العيون) في القرآن الكريم في عشرة مواطن كلها بمعنى عيون الماء</bdi></b></p>
+      <p class="tr ms">"Antaranya ialah apa yang khas pada <span class="nw">al-Qur'an</span> dalam penggunaan <span class="nw">«al-ʿuyūn»</span> dan <span class="nw">«al-aʿyun».</span> Ia tidak menggunakan <span class="nw">«al-ʿuyūn»</span> melainkan untuk mata air. Kata <span class="nw">«al-ʿuyūn»</span> terdapat dalam <span class="nw">al-Qur'an</span> di sepuluh tempat, semuanya dengan makna mata air."</p>
+      <p class="tr en">"Among these is what is particular to the Qur'an in its use of <span class="nw">“al-ʿuyūn”</span> and <span class="nw">“al-aʿyun”.</span> It uses <span class="nw">“al-ʿuyūn”</span> only for springs of water. The word <span class="nw">“al-ʿuyūn”</span> occurs in the Qur'an in ten places, all meaning springs of water."</p>
+      <cite><span class="ms">Fadil Salih <span class="nw">as-Samarra'i</span></span><span class="en">Fadil Salih <span class="nw">al-Samarra'i</span></span>, <i><span class="ms">Asrar <span class="nw">al-Bayan</span> fi <span class="nw">at-Ta'bir</span> <span class="nw">al-Qur'ani</span></span><span class="en">Asrar <span class="nw">al-Bayan</span> fi <span class="nw">al-Ta'bir</span> <span class="nw">al-Qur'ani</span></span></i>, <span class="ms">bab</span><span class="en">chapter</span> «<span class="ms"><span class="nw">at-Ta'bir</span> <span class="nw">al-Qur'ani</span></span><span class="en"><span class="nw">al-Ta'bir</span> <span class="nw">al-Qur'ani</span></span>» (Shamela; <span class="ms">penomboran halaman Shamela, bukan cetakan</span><span class="en">Shamela's own page numbering, not the printed one</span>)</cite>
+    </blockquote>
+    <p class="ms" style="margin-top:22px"><b>(d) «Mayyit»: yang belum mati, atau sama sahaja?</b> Di sini ulama bahasa berbeza pandangan:</p>
+    <p class="en" style="margin-top:22px"><b>(d) “Mayyit”: one not yet dead, or the same thing?</b> Here the scholars of language differ:</p>
+    <ul class="pandangan ms">
+      <li><b>Ada beza:</b> <span class="nw">al-Ḥasan,</span> <span class="nw">al-Farrā'</span> dan <span class="nw">al-Kisā'ī</span> (dinukil oleh <span class="nw">al-Qurṭubi):</span> <span class="nw">«al-mayyit»</span> (dengan tasydid, iaitu sabdu) ialah yang belum mati dan akan mati; <span class="nw">«al-mayt»</span> (tanpa tasydid) ialah yang telah berpisah dengan rohnya.</li>
+      <li><b>Sama makna:</b> <span class="nw">az-Zajjāj</span> (ketika mentafsir 5:3): disebut «mayyit» dan «mayt», dan maknanya satu. Beliau menolak pembezaan itu: <b><bdi lang="ar">وهذا خطأ، إنما ميِّت يصلح لما قد مات ولما سيموت</bdi></b> (ini silap; «mayyit» sesuai untuk yang telah mati dan juga yang akan mati).</li>
+    </ul>
+    <ul class="pandangan en">
+      <li><b>There is a difference:</b> <span class="nw">al-Ḥasan,</span> <span class="nw">al-Farrā'</span> and <span class="nw">al-Kisā'ī</span> (quoted by <span class="nw">al-Qurṭubi):</span> <span class="nw">“al-mayyit”</span> (with a doubled yā') is one who has not died and will die; <span class="nw">“al-mayt”</span> (without doubling) is one whose soul has left him.</li>
+      <li><b>Same meaning:</b> <span class="nw">al-Zajjāj</span> (commenting on 5:3): one says “mayyit” and “mayt”, and the meaning is one. He rejects the distinction: <b><bdi lang="ar">وهذا خطأ، إنما ميِّت يصلح لما قد مات ولما سيموت</bdi></b> (this is a mistake; “mayyit” suits both one who has died and one who will die).</li>
+    </ul>
+    <blockquote>
+      <p class="ar"><b><bdi lang="ar">وَقَالَ الْحَسَنُ وَالْفَرَّاءُ وَالْكِسَائِيُّ: الْمَيِّتُ بِالتَّشْدِيدِ مَنْ لَمْ يَمُتْ وَسَيَمُوتُ، وَالْمَيْتُ بِالتَّخْفِيفِ مَنْ فَارَقَتْهُ الرُّوحُ، فَلِذَلِكَ لَمْ تُخَفَّفْ هُنَا.</bdi></b></p>
+      <p class="tr ms"><span class="nw">"Al-Ḥasan,</span> <span class="nw">al-Farrā'</span> dan <span class="nw">al-Kisā'ī</span> berkata: <span class="nw">«al-mayyit»</span> dengan tasydid ialah yang belum mati dan akan mati, dan <span class="nw">«al-mayt»</span> tanpa tasydid ialah yang telah ditinggalkan rohnya; sebab itu ia tidak diringankan di sini."</p>
+      <p class="tr en"><span class="nw">"Al-Ḥasan,</span> <span class="nw">al-Farrā'</span> and <span class="nw">al-Kisā'ī</span> said: <span class="nw">“al-mayyit”</span> with doubling is one who has not died and will die, and <span class="nw">“al-mayt”</span> without doubling is one whose soul has left him; that is why it is not lightened here."</p>
+      <cite><span class="nw">al-Qurṭubi</span> (w./d. 671H), <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">15/254</span>, <span class="ms">tentang</span><span class="en">on</span> 39:30 (Shamela). <span class="ms"><span class="nw">Az-Zajjāj</span></span><span class="en"><span class="nw">Al-Zajjāj</span></span> (w./d. 311H), <i>Ma'ani <span class="nw">al-Qur'an</span> wa I'rabuh</i>, <span class="nw">2/144</span>, <span class="ms">tentang</span><span class="en">on</span> 5:3: <bdi lang="ar">يقال مَيِّت، ومَيْت، والمعنى واحد</bdi>.</cite>
+    </blockquote>
+    <p class="ms">Perbezaan pandangan ini tentang bentuk tunggal «mayyit» dan «mayt»; ia berkaitan, tetapi bukan sama, dengan pemerhatian Dr Fadil tentang jamaknya.</p>
+    <p class="en">This difference of opinion concerns the singular forms “mayyit” and “mayt”; it is related to, but not the same as, Dr Fadil's observation about the plurals.</p>
+    <p class="nota-kecil ms">Semua nukilan daripada <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> halaman mungkin berbeza dalam cetakan lain.</p>
+    <p class="nota-kecil en">All quotations are from <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> pagination may differ in other editions.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">5</span><span class="ms">Empat Kata Kunci</span><span class="en">Four Key Words</span></h2>
+    <div class="kunci">
+      <div><p class="ar">جَمْع</p><span><b>jamʿ</b><br><span class="ms">(jamak: kata untuk bilangan banyak)</span><span class="en">(plural)</span></span></div>
+      <div><p class="ar">تَخْصِيص</p><span><b>takhṣīṣ</b><br><span class="ms">(pengkhususan: satu lafaz untuk satu makna)</span><span class="en">(specification: one word kept for one meaning)</span></span></div>
+      <div><p class="ar">أَهْلِيّ</p><span><b>ahlī</b><br><span class="ms">(jinak, dipelihara manusia)</span><span class="en">(domestic, kept by people)</span></span></div>
+      <div><p class="ar">وَحْشِيّ</p><span><b>waḥshī</b><br><span class="ms">(liar, hidup di alam bebas)</span><span class="en">(wild, living in the open)</span></span></div>
+    </div>
+    <p class="nota-kecil ms" style="margin-top:10px">Huraian makna di atas ialah ringkasan umum untuk pembaca, bukan takrif daripada satu kitab tertentu.</p>
+    <p class="nota-kecil en" style="margin-top:10px">These meanings are a general summary for readers, not definitions taken from a particular book.</p>
+  </section>
+
+  <section class="renung">
+    <span class="label l-renung"><span class="ms">Tadabbur · renungan peribadi</span><span class="en">Tadabbur · personal reflection</span></span>
+    <h2><span class="ms">Setiap Lafaz Ada Tempatnya</span><span class="en">Every Word Has Its Place</span></h2>
+    <div class="ms">
+      <p>Jika pada jamak seekor keldai pun <span class="nw">al-Qur'an</span> begitu teliti, tentulah <em>tiada satu lafaz pun di dalamnya yang diletakkan secara kebetulan</em>. Ketelitian ini mengajak kita membaca dengan lebih perlahan dan lebih bertanya.</p>
+      <p>Ayat Luqman itu sendiri ialah pelajaran adab. Sheikh <span class="nw">as-Saʿdi</span> berkata tentang merendahkan suara: <b><bdi lang="ar">أدبا مع الناس ومع الله</bdi></b> (sebagai adab terhadap manusia dan terhadap Allah), dan: <b><bdi lang="ar">فلو كان في رفع الصوت البليغ فائدة ومصلحة، لما اختص بذلك الحمار، الذي قد علمت خسته وبلادته</bdi></b> (kalaulah meninggikan suara dengan kuat itu ada faedah dan kebaikannya, tentu ia tidak menjadi sifat khas keldai, yang engkau tahu betapa rendah dan dungunya).</p>
+      <p>Dan «mayyitūn» pula: kita yang masih hidup ini sudah pun dinamakan dengan kematian. Qatadah berkata tentang 39:30: <b><bdi lang="ar">نُعِيَتْ إِلَى النَّبِيِّ ﷺ نَفْسُهُ، وَنُعِيَتْ إِلَيْكُمْ أَنْفُسُكُمْ</bdi></b> (telah dikhabarkan kepada Nabi ﷺ tentang kewafatan dirinya, dan telah dikhabarkan kepada kamu tentang kematian diri kamu). Maka persoalannya bukan «adakah», tetapi «dengan bekal apa».</p>
+    </div>
+    <div class="en">
+      <p>If the Qur'an is this careful even with the plural of a donkey, then surely <em>not a single word in it is placed by chance</em>. That care invites us to read more slowly and to ask more questions.</p>
+      <p>The Luqman verse is itself a lesson in manners. Sheikh <span class="nw">al-Saʿdi</span> says of lowering the voice: <b><bdi lang="ar">أدبا مع الناس ومع الله</bdi></b> (as good manners with people and with Allah), and: <b><bdi lang="ar">فلو كان في رفع الصوت البليغ فائدة ومصلحة، لما اختص بذلك الحمار، الذي قد علمت خسته وبلادته</bdi></b> (had there been any benefit or good in raising the voice loudly, it would not have been the special trait of the donkey, whose lowliness and dullness you know).</p>
+      <p>And “mayyitūn”: we who are still alive have already been named by death. Qatadah says of 39:30: <b><bdi lang="ar">نُعِيَتْ إِلَى النَّبِيِّ ﷺ نَفْسُهُ، وَنُعِيَتْ إِلَيْكُمْ أَنْفُسُكُمْ</bdi></b> (the Prophet ﷺ was given the news of his own death, and you have been given the news of yours). So the question is not “whether”, but “with what provision”.</p>
+    </div>
+    <p class="nota-kecil" style="color:#cfe3c4"><span class="ms"><span class="nw">As-Saʿdi</span></span><span class="en"><span class="nw">Al-Saʿdi</span></span> (w./d. 1376H), <i><span class="ms">Taysir <span class="nw">al-Karim</span> <span class="nw">ar-Rahman</span></span><span class="en">Taysir <span class="nw">al-Karim</span> <span class="nw">al-Rahman</span></span></i>, <span class="ms">hlm.</span><span class="en">p.</span> 648, <span class="ms">tentang</span><span class="en">on</span> 31:19; <span class="nw">al-Qurṭubi,</span> <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">15/254</span>, <span class="ms">kata-kata Qatadah tentang</span><span class="en">Qatadah's words on</span> 39:30 (Shamela).</p>
+  </section>
+
+  <section>
+    <h2><span class="no">6</span><span class="ms">Muhasabah (menilai diri)</span><span class="en">Muhasabah (self-reflection)</span></h2>
+    <ol class="muhasabah ms">
+      <li>Suara saya di rumah, di tempat kerja dan di media sosial: adakah ia direndahkan sebagai adab, atau ditinggikan untuk menang?</li>
+      <li>Apabila diingatkan dengan <span class="nw">al-Qur'an,</span> adakah saya mendekat, atau «berpaling lari dari peringatan»?</li>
+      <li>Saya juga termasuk «mayyitūn». Apakah bekal yang sedang saya siapkan?</li>
+    </ol>
+    <ol class="muhasabah en">
+      <li>My voice at home, at work and on social media: is it lowered out of good manners, or raised in order to win?</li>
+      <li>When I am reminded with the Qur'an, do I draw near, or “turn and flee from the reminder”?</li>
+      <li>I too am among the “mayyitūn”. What provision am I preparing?</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2><span class="no">7</span><span class="ms">Amalan Minggu Ini</span><span class="en">Practice This Week</span></h2>
+    <ul class="amal ms">
+      <li><b>Baca nasihat Luqman:</b> Luqmān 31:12–19 dengan terjemahan; pilih satu nasihat untuk diamalkan minggu ini.</li>
+      <li><b>Rendahkan suara:</b> pilih satu suasana (dengan anak, pasangan atau rakan sekerja) dan sengaja bercakap dengan lebih perlahan.</li>
+      <li><b>Cari satu pasangan lafaz:</b> apabila membaca <span class="nw">al-Qur'an,</span> catat satu kata yang datang dalam dua bentuk, dan tanyakan kepada guru anda bezanya.</li>
+      <li><b>Kongsi satu pelajaran:</b> terangkan kepada ahli keluarga beza «ḥamīr» dan «ḥumur» dalam <span class="nw">al-Qur'an.</span></li>
+    </ul>
+    <ul class="amal en">
+      <li><b>Read Luqman's advice:</b> Luqmān 31:12–19 with a translation; choose one piece of advice to practise this week.</li>
+      <li><b>Lower your voice:</b> choose one setting (with a child, a spouse or a colleague) and deliberately speak more gently.</li>
+      <li><b>Find one pair of words:</b> as you read the Qur'an, note one word that comes in two forms, and ask your teacher about the difference.</li>
+      <li><b>Share one lesson:</b> explain to your family the difference between “ḥamīr” and “ḥumur” in the Qur'an.</li>
+    </ul>
+  </section>
+
+  <div class="zikir">
+    <p class="ar q">وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ</p>
+    <p class="ms">«Dan sederhanakanlah langkahmu semasa berjalan, juga rendahkanlah suaramu (semasa berkata-kata)…» (Luqmān 31:19)</p>
+    <p class="en">“And walk at a moderate pace, and lower your voice (when speaking)…” (Luqmān 31:19)</p>
+  </div>
+
+  <section class="sertai">
+    <img src="attartil-logo.png" alt="AtTartil Quranic Institute">
+    <h2><span class="ms">Ingin memahami <span class="nw">al-Qur'an</span> seperti ini?</span><span class="en">Want to understand the Qur'an like this?</span></h2>
+    <p class="lead ms">Sertai <b>AFAM (AtTartil Full-Access Membership)</b> dan teruskan perjalanan daripada membaca, kepada memahami, merenung dan mengamalkan <span class="nw">al-Qur'an.</span></p>
+    <p class="lead en">Join <b>AFAM (AtTartil Full-Access Membership)</b> and continue the journey from reading the Qur'an to understanding, reflecting on and living it.</p>
+    <ul class="ms">
+      <li>Akses kepada kelas rakaman dan program-program lepas AtTartil</li>
+      <li>Kandungan tadabbur dan bahasa <span class="nw">al-Qur'an</span></li>
+      <li>Belajar ikut masa anda, di mana-mana peranti</li>
+      <li>Komuniti pelajar untuk bertanya dan saling menyokong</li>
+    </ul>
+    <ul class="en">
+      <li>Access to AtTartil's recorded classes and past programmes</li>
+      <li>Tadabbur and Qur'anic language content</li>
+      <li>Learn at your own pace, on any device</li>
+      <li>A learners' community for questions and support</li>
+    </ul>
+    <p class="harga"><span class="ms">$10 sebulan atau $120 setahun</span><span class="en">$10 a month or $120 a year</span></p>
+    <div class="cta">
+      <a class="utama" href="https://attartilqi.com/afam" target="_blank" rel="noopener"><span class="ms">Sertai AFAM</span><span class="en">Join AFAM</span> →</a>
+      <a class="kedua" href="https://wa.me/6593725111" target="_blank" rel="noopener"><span class="ms">Tanya di WhatsApp</span><span class="en">Ask on WhatsApp</span></a>
+    </div>
+    <p class="sosial"><span class="ms">Ikuti siri Peringatan Ulama:</span><span class="en">Follow the Scholars' Reminders series:</span><br>
+      <a href="https://www.instagram.com/attartilqi/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/attartil" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/channel/UCPv1RPGjbULC0Wfx9BQ3v1Q" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@attartilcs" target="_blank" rel="noopener">TikTok</a> · <a href="https://chat.whatsapp.com/JCuiFYFNTSn3CycNfE0k6T" target="_blank" rel="noopener"><span class="ms">Komuniti WhatsApp</span><span class="en">WhatsApp Community</span></a></p>
+  </section>
+
+  <p style="text-align:center;margin:36px 0 0;font-family:'Inter',system-ui,sans-serif;font-weight:600"><a href="../" style="color:var(--hijau);text-decoration:none">← <span class="ms">Semua siri Peringatan Ulama</span><span class="en">All Scholars' Reminders episodes</span></a></p>
+
+
+  <footer>
+    <div class="visi"><img src="attartil-logo.png" alt=""><span><b>ATTARTIL QURANIC INSTITUTE</b>"Where Qur'anic Knowledge Transforms Lives"</span></div>
+    <div class="ms">
+      <b>Rujukan</b>
+      <ol>
+        <li>Teks ayat: Mushaf Madinah (riwayat Hafs 'an 'Asim), fon KFGQPC Uthmanic Script Hafs; disemak dengan <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela.</span></li>
+        <li>Terjemahan ayat (BM): <i>Tafsir Pimpinan <span class="nw">ar-Rahman</span></i>, Sheikh Abdullah Basmeih (JAKIM). Terjemahan ayat (Inggeris): terjemahan ringkas AtTartil yang mengikut makna Basmeih (disemak oleh penyemak AtTartil).</li>
+        <li>Ibn Kathir, <i>Tafsir</i> (Dar Ibn <span class="nw">al-Jawzi),</span> <span class="nw">7/429</span> dan <span class="nw">3/532</span>; <span class="nw">al-Qurṭubi,</span> <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">19/88</span> dan <span class="nw">15/254</span>; Ibn ʿAsyur, <i><span class="nw">at-Tahrir</span> wa <span class="nw">at-Tanwir</span></i>, <span class="nw">29/329</span>; <span class="nw">ar-Raghib,</span> <i><span class="nw">al-Mufradat</span></i>, hlm. 256; <span class="nw">az-Zajjāj,</span> <i>Ma'ani <span class="nw">al-Qur'an</span> wa I'rabuh</i>, <span class="nw">2/144</span>; Fadil Salih <span class="nw">as-Samarra'i,</span> <i>Asrar <span class="nw">al-Bayan</span> fi <span class="nw">at-Ta'bir</span> <span class="nw">al-Qur'ani</span></i>; <span class="nw">as-Saʿdi,</span> <i>Taysir <span class="nw">al-Karim</span> <span class="nw">ar-Rahman</span></i>, hlm. 648; <i>Ṣaḥīḥ <span class="nw">al-Bukhārī</span></i> (<span class="nw">as-Sulṭāniyyah),</span> <span class="nw">5/136</span> (<span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> halaman mungkin berbeza dalam cetakan lain).</li>
+        <li>Isi ceramah: rakaman video (bahasa Arab), 3&nbsp;min&nbsp;24&nbsp;s. Pengenalan siapa penceramah dan siapa pengacara pada setiap baris sari kata dibuat berdasarkan isi percakapan.</li>
+      </ol>
+      <p>Bahagian bertanda "Tadabbur" ialah renungan peribadi, bukan tafsir. Bahagian "Semakan lafaz" ialah semakan AtTartil sendiri, bukan nukilan ulama. Nota ini ialah bahan pembelajaran dan bukan fatwa.</p>
+    </div>
+    <div class="en">
+      <b>References</b>
+      <ol>
+        <li>Arabic verse text: the Madinah Mushaf (Hafs 'an 'Asim), KFGQPC Uthmanic Script Hafs font; checked against <span class="nw">al-Maktabah</span> <span class="nw">al-Shamela.</span></li>
+        <li>Malay verse translation: <i>Tafsir Pimpinan <span class="nw">ar-Rahman</span></i>, Sheikh Abdullah Basmeih (JAKIM). English verse translation: AtTartil's own simple translation, following the meaning of Basmeih (checked by AtTartil's verifier).</li>
+        <li>Ibn Kathir, <i>Tafsir</i> (Dar Ibn <span class="nw">al-Jawzi),</span> <span class="nw">7/429</span> and <span class="nw">3/532</span>; <span class="nw">al-Qurṭubi,</span> <i><span class="nw">al-Jami'</span> li-Ahkam <span class="nw">al-Qur'an</span></i>, <span class="nw">19/88</span> and <span class="nw">15/254</span>; Ibn ʿAshur, <i><span class="nw">al-Tahrir</span> wa <span class="nw">al-Tanwir</span></i>, <span class="nw">29/329</span>; <span class="nw">al-Raghib,</span> <i><span class="nw">al-Mufradat</span></i>, p. 256; <span class="nw">al-Zajjāj,</span> <i>Ma'ani <span class="nw">al-Qur'an</span> wa I'rabuh</i>, <span class="nw">2/144</span>; Fadil Salih <span class="nw">al-Samarra'i,</span> <i>Asrar <span class="nw">al-Bayan</span> fi <span class="nw">al-Ta'bir</span> <span class="nw">al-Qur'ani</span></i>; <span class="nw">al-Saʿdi,</span> <i>Taysir <span class="nw">al-Karim</span> <span class="nw">al-Rahman</span></i>, p. 648; <i>Ṣaḥīḥ <span class="nw">al-Bukhārī</span></i> (<span class="nw">al-Sulṭāniyyah),</span> <span class="nw">5/136</span> (<span class="nw">al-Maktabah</span> <span class="nw">al-Shamela;</span> pagination may differ in other editions).</li>
+        <li>Lecture content: video recording (in Arabic), 3&nbsp;min&nbsp;24&nbsp;s. Who is the speaker and who is the host on each subtitle line was worked out from what is said.</li>
+      </ol>
+      <p>Sections marked "Tadabbur" are personal reflection, not tafsir. The "Word check" notes are AtTartil's own checks, not quotations from scholars. These notes are learning material and not a fatwa.</p>
+    </div>
+  </footer>
+</main>
+<script>
+(function(){
+  var root=document.documentElement;
+  var titles={ms:"Ḥamīr atau Ḥumur? Rahsia Jamak dalam al-Qur'an",en:"Ḥamīr or Ḥumur? The Secret of Plurals in the Qur'an"};
+  var r={ms:document.getElementById("lang-ms"),en:document.getElementById("lang-en")};
+  function set(lang,save){
+    r[lang].checked=true;
+    root.setAttribute("data-lang",lang);
+    root.setAttribute("lang",lang);
+    document.title=titles[lang];
+    var v=document.querySelectorAll("video");
+    for(var j=0;j<v.length;j++){if(!v[j].classList.contains(lang)){try{v[j].pause();}catch(e){}}}
+    if(save){try{localStorage.setItem("tasbih-lang",lang);}catch(e){}}
+  }
+  var q=null;
+  try{q=new URLSearchParams(location.search).get("lang");}catch(e){}
+  if(q==="bm")q="ms";
+  var saved=null;
+  try{saved=localStorage.getItem("tasbih-lang");}catch(e){}
+  if(q==="ms"||q==="en"){set(q,true);}
+  else if(saved==="ms"||saved==="en"){set(saved,false);}
+  else if(r.en.checked){set("en",false);}
+  r.ms.addEventListener("change",function(){set("ms",true);});
+  r.en.addEventListener("change",function(){set("en",true);});
+})();
+</script>
+
+</body>
+</html>
